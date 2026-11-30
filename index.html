@@ -204,6 +204,19 @@ td.t{font-family:"Times New Roman",serif;font-weight:700;font-size:16px;color:va
 .turning b{font-size:15px;display:block;margin-bottom:5px}
 .turning p{font-size:13.5px;color:#4F6046;line-height:1.75}
 
+
+/* ---------- 咨询 CTA ---------- */
+.cta-sec{padding:34px 0 0}
+.cta{display:flex;justify-content:space-between;align-items:center;gap:26px;flex-wrap:wrap;
+  background:#232320;border-radius:16px;padding:26px 30px}
+.cta b{display:block;font-size:18px;color:#fff;margin-bottom:6px;letter-spacing:.02em}
+.cta p{font-size:13.5px;color:#A8A89E;line-height:1.7}
+.cta-tel{flex:none;display:flex;flex-direction:column;align-items:flex-end;text-decoration:none;
+  color:var(--yellow);font-family:"Times New Roman",Georgia,serif;font-weight:700;
+  font-size:31px;letter-spacing:.03em;line-height:1.15}
+.cta-tel span{font-family:"Microsoft YaHei",sans-serif;font-size:11.5px;font-weight:400;
+  letter-spacing:.18em;color:#8A8A80;margin-bottom:3px}
+
 footer{margin-top:64px;background:#232320;color:#B8B8AE;padding:38px 0 42px;font-size:13.5px}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 footer b{color:#fff;font-size:15px}
@@ -262,6 +275,8 @@ body.editing [contenteditable="true"]:focus{background:#FFF0C2;box-shadow:inset 
   .cards,.logic,.eng,.copy,.day,.showcase-in,.logic.four{grid-template-columns:1fr}
   .showcase{padding:38px 0}
   .showcase-text h2{font-size:21px}
+  .cta{padding:22px 22px;gap:16px}
+  .cta-tel{align-items:flex-start;font-size:28px}
   .res-stats{grid-template-columns:1fr}
   th,td{padding:12px 12px;font-size:13px}
   td:first-child{white-space:nowrap}
@@ -460,12 +475,22 @@ body.editing [contenteditable="true"]:focus{background:#FFF0C2;box-shadow:inset 
     </div>
   </section>
 
+  <section class="cta-sec">
+    <div class="cta">
+      <div>
+        <b>想给孩子试试这条路线？</b>
+        <p>先看看这套 410 天的资料包怎么用，再决定要不要开始。</p>
+      </div>
+      <a class="cta-tel" href="tel:18302649793"><span>咨询电话</span>183 0264 9793</a>
+    </div>
+  </section>
+
 </main>
 
 <footer>
   <div class="wrap">
     <div><b>一条 410 天的英语路线</b><br><span>言蹊教育 ／ AA–C · D–E · F–G · H–I · J ／ 每日固定输入包</span></div>
-    <div style="text-align:right"><span>资料整理 2026-11<br>母语式输入 · 窄式连播 · 看听同源</span></div>
+    <div style="text-align:right"><span>咨询电话 <a href="tel:18302649793" style="color:var(--yellow);text-decoration:none;font-family:'Times New Roman',serif;font-size:17px;font-weight:700;letter-spacing:.03em">183 0264 9793</a><br>母语式输入 · 窄式连播 · 看听同源</span></div>
   </div>
 </footer>
 
